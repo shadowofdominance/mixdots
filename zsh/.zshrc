@@ -154,6 +154,7 @@ alias saa="sudo apt autoremove"
 
 # Configuration aliases
 alias zshconf="nvim ~/.zshrc"
+alias alaconf="nvim ~/.config/alacritty/alacritty.toml"
 alias zou="source ~/.zshrc"
 
 alias swayconf="nvim ~/.config/sway/config"
