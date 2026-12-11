@@ -14,7 +14,7 @@ H=900
 mkdir -p "$CACHE"
 
 IMG="$(find "$DIR" -maxdepth 2 -type f \
-        \( -iname '*.jpg' -o -iname '*.jpeg' -o -iname '*.png' -o -iname '*.webp' \) \
+        \( -iname '*.jpg' -o -iname '*.jpeg' -o -iname '*.png' -o -iname '*.webp' -o -iname '*.gif' \) \
         2>/dev/null | shuf -n 1)"
 
 THEME_STR=""

@@ -151,6 +151,7 @@ alias saf="sudo apt full-upgrade"
 alias sai="sudo apt install"
 alias sar="sudo apt remove"
 alias saa="sudo apt autoremove"
+alias alu="apt list --upgradable"
 
 # Configuration aliases
 alias zshconf="nvim ~/.zshrc"
