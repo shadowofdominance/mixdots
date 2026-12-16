@@ -153,9 +153,14 @@ alias sar="sudo apt remove"
 alias saa="sudo apt autoremove"
 alias alu="apt list --upgradable"
 
+# fastfetch alias
+alias ff="fastfetch"
+
 # Configuration aliases
 alias zshconf="nvim ~/.zshrc"
 alias alaconf="nvim ~/.config/alacritty/alacritty.toml"
+alias kittyconf="nvim ~/.config/kitty/kitty.conf"
+alias ffconf="nvim ~/.config/fastfetch/config.jsonc"
 alias zou="source ~/.zshrc"
 
 alias swayconf="nvim ~/.config/sway/config"
@@ -164,7 +169,7 @@ alias niriconf="nvim ~/.config/niri/config.kdl"
 alias mangoconf="nvim ~/.config/mango/"
 
 # fastfetch
-fastfetch --logo .config/fastfetch/asciiart.txt
+fastfetch
 
 # Unity CLI
 case ":${PATH}:" in *:"$HOME/.local/bin":*) ;; *) export PATH="$HOME/.local/bin:$PATH" ;; esac

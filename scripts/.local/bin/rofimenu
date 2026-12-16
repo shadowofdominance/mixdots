@@ -6,7 +6,7 @@
 # Pictures come from ~/Pictures/RofiBanners (override: ROFI_IMAGES=/some/dir).
 # Any image works: it is centre-cropped to the panel shape once and cached,
 # so later launches are instant.
-
+THEME="$HOME/.config/rofi/noctalia.rasi"
 DIR="${ROFI_IMAGES:-$HOME/.config/rofi/RofiBanners/}"
 CACHE="${XDG_CACHE_HOME:-$HOME/.cache}/rofi-banner"
 W=600      # 2x the panel size in config.rasi (300 x 450), keep the same ratio
@@ -41,4 +41,4 @@ if [ $# -eq 0 ]; then
     set -- -show drun
 fi
 
-exec rofi "$@" -theme-str "$THEME_STR"
+exec rofi "$@" -theme "$THEME" -theme-str "$THEME_STR"

@@ -1,11 +1,12 @@
 [general]
+# import = ["~/.config/alacritty/themes/noctalia.toml"]
 live_config_reload = true
 
 [window]
 padding = { x = 10, y = 10 }
 dimensions = { columns = 100, lines = 25 }
 dynamic_padding = true
-opacity = 0.75
+opacity = 0.80
 decorations = "Full"
 dynamic_title = true
 blur = true
@@ -30,7 +31,7 @@ save_to_clipboard = true
 
 [cursor]
 style = { shape = "Block", blinking = "Always" }
-
+#
 [colors.primary]
 background = "#282a36"
 # background = "#000000"
