@@ -48,14 +48,14 @@ window {
     height:           480px;
     padding:          14px;
     background-color: @bg-panel;
-    border:           1px;
-    border-color:     @outline;
-    border-radius:    22px;
+    border:           3px;
+    border-color:     @accent;
+    border-radius:    10px;
 }
 
 mainbox {
     orientation: horizontal;
-    spacing:     14px;
+    spacing:     10px;
     children:    [ imagebox, content ];
 }
 
@@ -76,7 +76,7 @@ dummy {
 /* ---------- right: search + list ---------- */
 content {
     orientation: vertical;
-    spacing:     12px;
+    spacing:     14px;
     children:    [ inputbar, message, listview ];
 }
 
@@ -86,7 +86,7 @@ inputbar {
     background-color: @surface-soft;
     border:           1px;
     border-color:     @outline;
-    border-radius:    12px;
+    border-radius:    10px;
     children:         [ prompt, entry, num-filtered-rows, textbox-num-sep, num-rows ];
 }
 
@@ -130,7 +130,7 @@ textbox {
 
 listview {
     expand:       true;
-    lines:        7;
+    lines:        8;
     columns:      1;
     fixed-height: true;
     dynamic:      true;
@@ -144,7 +144,7 @@ element {
     spacing:       14px;
     border:        1px;
     border-color:  transparent;
-    border-radius: 12px;
+    border-radius: 10px;
     orientation:   horizontal;
 }
 
