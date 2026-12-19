@@ -161,12 +161,21 @@ alias zshconf="nvim ~/.zshrc"
 alias alaconf="nvim ~/.config/alacritty/alacritty.toml"
 alias kittyconf="nvim ~/.config/kitty/kitty.conf"
 alias ffconf="nvim ~/.config/fastfetch/config.jsonc"
+alias nvconf="nvim ~/.config/nvim/"
+
 alias zou="source ~/.zshrc"
+
 
 alias swayconf="nvim ~/.config/sway/config"
 alias wayconf="nvim ~/.config/waybar/config.jsonc"
 alias niriconf="nvim ~/.config/niri/config.kdl"
 alias mangoconf="nvim ~/.config/mango/"
+
+fastfetch() {
+  local img
+  img=$(find "$HOME/.config/fastfetch/Pics" -type f -iname '*.png' | shuf -n1)
+  command fastfetch --logo "$img" --logo-type kitty-direct --logo-width 22 "$@"
+}
 
 # fastfetch
 fastfetch
