@@ -27,6 +27,7 @@ The look and feel are the same across all three wayland compositors!
 | `sway/` | Sway compositor |
 | `mango/` | Mango compositor |
 | `niri/` | Niri compositor |
+| `umbriel/` | Umbriel Compositor |
 | `quickshell/` | Quickshell widgets/bar |
 | `noctalia/` | Noctalia shell |
 | `alacritty/` | Alacritty terminal (main) |
